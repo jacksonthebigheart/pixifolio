@@ -1,0 +1,8 @@
+:where(a,button,input,select,textarea):focus-visible {
+  outline: 2px solid var(--accent, #294a5a);
+  outline-offset: 4px;
+}
+
+:where(a,button,input,select,textarea):focus:not(:focus-visible) {
+  outline: none;
+}
