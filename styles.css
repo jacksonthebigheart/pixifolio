@@ -83,3 +83,8 @@
 .blog-note{margin-top:52px;text-align:left;background:var(--ink);color:var(--paper);min-height:0}
 .blog-note span{color:#a9aa9d}.blog-note p{font:400 24px/1.15 var(--serif);max-width:560px;margin:18px 0 20px}.blog-note .text-link{color:var(--paper)}
 @media(max-width:760px){.blog-feature img{height:300px}.blog-steps,.blog-archive{grid-template-columns:1fr}.blog-archive img{height:280px}.blog-subtitle{margin-top:62px}.blog-note p{font-size:21px}}
+
+/* Composite hero artwork must stay intact: it contains a chart and small labels. */
+.hero-image{background:transparent;padding:0;display:block;aspect-ratio:3 / 2;min-height:0;overflow:hidden;box-shadow:12px 14px 0 var(--paper2)}
+.hero-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+@media(max-width:760px){.hero-image{aspect-ratio:3 / 2;min-height:0;box-shadow:8px 8px 0 var(--paper2)}}
