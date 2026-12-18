@@ -51,6 +51,10 @@
 .proof-control:hover{background:rgba(244,240,233,.95)}
 .proof-slide-copy>p:not(.mono-label){color:var(--muted);max-width:460px;font-size:18px}
 .format-card .mono-label{min-height:32px;display:flex;align-items:center;justify-content:center;text-align:center}
+.income-banner{padding-top:clamp(42px,6vw,78px);padding-bottom:clamp(42px,6vw,78px);background:var(--paper)}
+.income-banner picture{display:block;width:100%;overflow:hidden;background:#e8dfd1;border:1px solid rgba(23,23,20,.14);box-shadow:10px 12px 0 var(--paper2)}
+.income-banner img{display:block;width:100%;height:auto;max-height:620px;object-fit:cover}
+.income-banner .caption{margin-left:2px}
 .triptych{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:transparent;min-height:0}
 .triptych img{width:100%;height:460px;object-fit:cover;display:block}
 .triptych img:nth-child(2){margin-top:34px}
